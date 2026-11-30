@@ -4,9 +4,9 @@
 
 1,000 real .net one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [57,735 names on .net](https://unique.domains/tld/net); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [57,741 names on .net](https://unique.domains/tld/net); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-22,089 one-word .net names are free to register today. Cheapest first year $7.49 at Dynadot, renewal $12.52 there. 1,222 .net sales in the last 12 months, median $565.
+22,135 one-word .net names are free to register today. Cheapest first year $7.49 at Dynadot, renewal $12.52 there. 1,222 .net sales in the last 12 months, median $565.
 
 Live page: [unique.domains/tld/net](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=top_tld_page)
 
@@ -30,28 +30,28 @@ Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kagg
 
 The first 20 rows of the file, in the file's order.
 
-| domain              | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ------------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| airedale.net        | resell    | —              | —             | high           | low    | 8      |
-| gamont.net          | available | $16.50         | —             | high           | low    | 6      |
-| deter.net           | resell    | —              | —             | high           | low    | 5      |
-| spotlights.net      | resell    | —              | —             | high           | low    | 10     |
-| picnickers.net      | available | —              | —             | high           | low    | 10     |
-| forgot.net          | resell    | —              | —             | high           | low    | 6      |
-| awakenment.net      | available | $12.48         | $18.58        | high           | low    | 10     |
-| gongorism.net       | available | $11.99         | $15.95        | high           | high   | 9      |
-| helper.net          | resell    | —              | —             | high           | low    | 6      |
-| twitterer.net       | available | $11.40         | $11.40        | high           | low    | 9      |
-| valk.net            | resell    | —              | —             | high           | low    | 4      |
-| saloonkeeping.net   | available | —              | —             | high           | low    | 13     |
-| otherworldly.net    | resell    | —              | —             | high           | low    | 12     |
-| graspable.net       | available | $11.40         | $11.40        | high           | low    | 9      |
-| anser.net           | resell    | —              | —             | high           | low    | 5      |
-| safeish.net         | available | $12.48         | $18.58        | high           | high   | 7      |
-| icehouses.net       | available | —              | —             | high           | low    | 9      |
-| infrastructures.net | premium   | —              | —             | high           | low    | 15     |
-| flabbergaster.net   | available | $11.40         | $11.40        | high           | high   | 13     |
-| fieldworker.net     | resell    | —              | —             | high           | low    | 11     |
+| domain            | status    | purchase_price | renewal_price | attractiveness | demand | length |
+| ----------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
+| airedale.net      | resell    | —              | —             | high           | low    | 8      |
+| gamont.net        | available | $16.50         | —             | high           | low    | 6      |
+| deter.net         | resell    | —              | —             | high           | low    | 5      |
+| spotlights.net    | resell    | —              | —             | high           | low    | 10     |
+| picnickers.net    | available | —              | —             | high           | low    | 10     |
+| forgot.net        | resell    | —              | —             | high           | low    | 6      |
+| awakenment.net    | available | $12.48         | $18.58        | high           | low    | 10     |
+| tilde.net         | resell    | —              | —             | high           | medium | 5      |
+| gongorism.net     | available | $11.99         | $15.95        | high           | high   | 9      |
+| helper.net        | resell    | —              | —             | high           | low    | 6      |
+| appellant.net     | resell    | —              | —             | high           | low    | 9      |
+| twitterer.net     | available | $11.40         | $11.40        | high           | low    | 9      |
+| valk.net          | resell    | —              | —             | high           | low    | 4      |
+| saloonkeeping.net | available | —              | —             | high           | low    | 13     |
+| otherworldly.net  | resell    | —              | —             | high           | low    | 12     |
+| pipefitter.net    | resell    | —              | —             | high           | low    | 11     |
+| additional.net    | resell    | —              | —             | high           | low    | 10     |
+| graspable.net     | available | $11.40         | $11.40        | high           | low    | 9      |
+| anser.net         | resell    | —              | —             | high           | low    | 5      |
+| safeish.net       | available | $16.50         | $18.58        | high           | high   | 7      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 13,493 names in the live list today.
+- The files hold 1,000 rows of the 15,465 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
