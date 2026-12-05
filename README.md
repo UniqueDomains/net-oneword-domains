@@ -1,18 +1,26 @@
-# Available .NET One-Word Domains
+# 26,814 Available One-Word .net Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=top_home).
+26,814 one-word .net names are free to register today. Cheapest first year $7.49 at Dynadot, renewal $12.52 there. 1,221 .net sales in the last 12 months, median $565.
 
-1,000 real .net one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [66,506 names on .net](https://unique.domains/tld/net); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 26,814 names at unique.domains/tld/net](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/net-oneword-domains/stargazers)
 
-26,057 one-word .net names are free to register today. Cheapest first year $7.49 at Dynadot, renewal $12.52 there. 1,221 .net sales in the last 12 months, median $565.
+**How many one-word .net domains are still available?**
 
-Live page: [unique.domains/tld/net](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=top_tld_page)
+26,814 of the 67,488 .net names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .net domain cost?**
+
+Dynadot is the cheapest first year today at $7.49, and renews at $12.52.
+
+**What do .net domains sell for?**
+
+1,221 .net sales in the last 12 months, median $565.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [net.csv](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.csv), 1,000 rows
 - [net.json](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/net-oneword-do
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain         | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| -------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| sultriness.net | available | $11.40         | $11.40        | high           | low    | 10     |
-| airedale.net   | resell    | —              | —             | high           | low    | 8      |
-| rattlety.net   | available | $11.86         | $11.86        | high           | low    | 8      |
-| gluzincin.net  | available | $16.50         | —             | high           | low    | 9      |
-| bowlike.net    | available | $11.40         | $11.40        | high           | low    | 7      |
-| gamont.net     | available | $16.50         | —             | high           | low    | 6      |
-| munchil.net    | available | $11.99         | $15.95        | high           | low    | 7      |
-| chrysamine.net | available | $16.50         | —             | high           | low    | 10     |
-| deter.net      | resell    | —              | —             | high           | low    | 5      |
-| spotlights.net | resell    | —              | —             | high           | low    | 10     |
-| picnickers.net | available | —              | —             | high           | low    | 10     |
-| forgot.net     | resell    | —              | —             | high           | low    | 6      |
-| awakenment.net | available | $12.48         | $18.58        | high           | low    | 10     |
-| droppable.net  | available | $15.95         | $15.95        | high           | low    | 9      |
-| diaconate.net  | available | $15.95         | $15.95        | high           | low    | 9      |
-| tilde.net      | resell    | —              | —             | high           | medium | 5      |
-| gongorism.net  | available | $11.99         | $15.95        | high           | high   | 9      |
-| helper.net     | resell    | —              | —             | high           | low    | 6      |
-| appellant.net  | resell    | —              | —             | high           | low    | 9      |
-| twitterer.net  | available | $11.40         | $11.40        | high           | low    | 9      |
+| domain              | status    | purchase_price | renewal_price | demand | length |
+| ------------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abiogenetical.net   | available | —              | —             | low    | 13     |
+| abled.net           | available | $11.40         | $11.40        | low    | 5      |
+| absquatulize.net    | available | $12.48         | $18.58        | low    | 12     |
+| acceptant.net       | available | $11.99         | $15.95        | low    | 9      |
+| accommodate.net     | resell    | —              | —             | low    | 11     |
+| accountment.net     | available | $11.40         | $11.40        | high   | 11     |
+| accrescence.net     | available | $11.40         | $11.40        | high   | 11     |
+| accrues.net         | available | $7.49          | $12.52        | low    | 7      |
+| acidophilicity.net  | available | —              | —             | low    | 14     |
+| acinar.net          | available | $7.49          | $12.52        | low    | 6      |
+| acrolophid.net      | available | $16.50         | —             | low    | 10     |
+| additional.net      | resell    | —              | —             | low    | 10     |
+| additionary.net     | available | $11.40         | $11.40        | high   | 11     |
+| addressable.net     | resell    | —              | —             | low    | 11     |
+| adequateness.net    | available | $11.40         | $11.40        | low    | 12     |
+| adularize.net       | available | $7.49          | $12.52        | low    | 9      |
+| aerodynamically.net | available | $11.40         | $11.40        | high   | 15     |
+| affix.net           | resell    | —              | —             | low    | 5      |
+| afford.net          | resell    | —              | —             | low    | 6      |
+| afforded.net        | resell    | —              | —             | low    | 8      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 21,515 names in the live list today.
+- The files hold 1,000 rows of the 23,514 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
