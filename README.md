@@ -1,14 +1,14 @@
-# 32,786 Available One-Word .net Domains
+# 34,673 Available One-Word .net Domains
 
-32,786 one-word .net names are free to register today. Cheapest first year $11.40 at Spaceship, renewal $11.40 there. 1,249 .net sales in the last 12 months, median $598.
+34,673 one-word .net names are free to register today. Cheapest first year $11.40 at Spaceship, renewal $11.40 there. 1,252 .net sales in the last 12 months, median $600.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 32,786 names at unique.domains/tld/net](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.json) • [.com list (6,376 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (50,584 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/net-oneword-domains/stargazers)
+**[See all 34,673 names at unique.domains/tld/net](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.json) • [.com list (6,819 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (52,976 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/net-oneword-domains/stargazers)
 
 **How many one-word .net domains are still available?**
 
-32,786 of the 74,958 .net names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+34,673 of the 77,309 .net names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .net domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $11.40, and renews at $11.40.
 
 **What do .net domains sell for?**
 
-1,249 .net sales in the last 12 months, median $598.
+1,252 .net sales in the last 12 months, median $600.
 
 ## Download
 
@@ -40,6 +40,7 @@ The first 20 names of the file in alphabetical order.
 
 | domain              | status    | purchase_price | renewal_price | demand | length |
 | ------------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abating.net         | available | $11.40         | $11.40        | low    | 7      |
 | abiogenetical.net   | available | $11.86         | $11.86        | low    | 13     |
 | abled.net           | available | $11.40         | $11.40        | low    | 5      |
 | absquatulize.net    | available | $12.48         | $18.58        | low    | 12     |
@@ -59,7 +60,6 @@ The first 20 names of the file in alphabetical order.
 | afrolike.net        | available | $11.86         | $11.86        | low    | 8      |
 | aiguille.net        | available | $12.48         | $18.58        | low    | 8      |
 | airedale.net        | resell    | —              | —             | low    | 8      |
-| alkoxy.net          | available | $16.50         | —             | low    | 6      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 31,335 names in the live list today.
+- The files hold 1,000 rows of the 34,248 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
