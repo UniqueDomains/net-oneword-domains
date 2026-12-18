@@ -1,14 +1,14 @@
-# 50,855 Available One-Word .net Domains
+# 52,568 Available One-Word .net Domains
 
-50,855 one-word .net names are free to register today. Cheapest first year $11.40 at Spaceship, renewal $11.40 there. 1,273 .net sales in the last 12 months, median $605.
+52,568 one-word .net names are free to register today. Cheapest first year $11.40 at Spaceship, renewal $11.40 there. 1,271 .net sales in the last 12 months, median $605.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 50,855 names at unique.domains/tld/net](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.json) • [.com list (13,045 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (72,907 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (26,210)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/net-oneword-domains/stargazers)
+**[See all 52,568 names at unique.domains/tld/net](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.json) • [.com list (13,530 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (75,162 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (26,666)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/net-oneword-domains/stargazers)
 
 **How many one-word .net domains are still available?**
 
-50,855 of the 95,728 .net names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+52,568 of the 97,702 .net names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .net domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $11.40, and renews at $11.40.
 
 **What do .net domains sell for?**
 
-1,273 .net sales in the last 12 months, median $605.
+1,271 .net sales in the last 12 months, median $605.
 
 ## Download
 
@@ -41,15 +41,14 @@ The first 20 names of the file in alphabetical order.
 | domain              | status    | purchase_price | renewal_price | demand | length |
 | ------------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abating.net         | available | $11.40         | $11.40        | low    | 7      |
+| aberrometer.net     | available | $15.95         | $15.95        | low    | 11     |
 | abiogenetical.net   | available | $11.86         | $11.86        | low    | 13     |
 | abled.net           | available | $11.40         | $11.40        | low    | 5      |
 | absolutists.net     | available | $11.40         | $11.40        | low    | 11     |
 | absquatulize.net    | available | $12.48         | $18.58        | low    | 12     |
-| acceptant.net       | available | $11.99         | $15.95        | low    | 9      |
 | acescent.net        | available | $11.40         | $11.40        | low    | 8      |
 | acetometer.net      | available | $15.95         | $15.95        | low    | 10     |
 | acinar.net          | available | $7.49          | $12.52        | low    | 6      |
-| acmaea.net          | available | $11.40         | $11.40        | low    | 6      |
 | aconitine.net       | available | $11.40         | $11.40        | low    | 9      |
 | acrobates.net       | available | $15.95         | $15.95        | low    | 9      |
 | acrolophid.net      | available | $16.50         | —             | low    | 10     |
@@ -60,6 +59,7 @@ The first 20 names of the file in alphabetical order.
 | adjournment.net     | resell    | —              | —             | low    | 11     |
 | aerodynamically.net | available | $11.40         | $11.40        | high   | 15     |
 | affix.net           | resell    | —              | —             | low    | 5      |
+| aficionada.net      | available | $11.40         | $11.40        | low    | 10     |
 
 ## What is in the data
 
