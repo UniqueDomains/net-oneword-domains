@@ -1,14 +1,14 @@
-# 69,983 Available One-Word .net Domains
+# 72,470 Available One-Word .net Domains
 
-69,983 one-word .net names are free to register today. Cheapest first year $11.40 at Spaceship, renewal $11.40 there. 1,267 .net sales in the last 12 months, median $618.
+72,470 one-word .net names are free to register today. Cheapest first year $11.40 at Spaceship, renewal $11.40 there. 1,278 .net sales in the last 12 months, median $640.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 69,983 names at unique.domains/tld/net](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.json) • [.com list (21,114 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (95,680 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,155)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/net-oneword-domains/stargazers)
+**[See all 72,470 names at unique.domains/tld/net](https://unique.domains/tld/net?utm_source=github&utm_medium=referral&utm_campaign=repo_net_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/net-oneword-domains/raw/main/net.json) • [.com list (21,955 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (98,720 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,691)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/net-oneword-domains/stargazers)
 
 **How many one-word .net domains are still available?**
 
-69,983 of the 116,829 .net names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+72,470 of the 119,602 .net names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .net domain cost?**
 
@@ -16,7 +16,7 @@ Spaceship is the cheapest first year today at $11.40, and renews at $11.40.
 
 **What do .net domains sell for?**
 
-1,267 .net sales in the last 12 months, median $618.
+1,278 .net sales in the last 12 months, median $640.
 
 ## Download
 
